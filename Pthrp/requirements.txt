@@ -1,0 +1,16 @@
+# Requirements for compute_pthrp_ch3_full_volumes.py
+#
+# Full-resolution ch_3 Pthrp volume computation with binned (8x12 lat/az)
+# near/far thresholds. Runtime deps only (no plotting libs needed).
+#
+# numpy       - arrays
+# scipy       - gaussian_filter (background subtraction), cKDTree (nearest centroid)
+# tifffile    - read full ImageJ TIFF stacks + spacing metadata
+# pandas      - nuclei_table.csv (centroids, class, latitude/azimuth, right_distance)
+# scikit-image- threshold_otsu (global signal threshold)
+
+numpy>=1.24
+scipy>=1.10
+tifffile>=2023.7
+pandas>=1.5
+scikit-image>=0.21

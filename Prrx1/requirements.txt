@@ -1,0 +1,20 @@
+# Requirements for Prrx1 confetti / clonal-expansion analysis scripts
+#
+# Scripts:
+#   clonal_expansion_cone.py      - confetti clonal expansion (visibility graph)
+#   collapse_color_columns.py     - collapse 4 colour columns -> color_code
+#   confetti_mask_colors.py       - confetti correction + Otsu masks + colour
+#                                   assignment (uses OpenCV; optional CuPy GPU)
+#   filter_latitude30.py          - keep latitude_deg < 30
+#   run_all_confetti.py           - orchestration (stdlib only)
+#   split_stroma_endothelium.py   - split results into stroma / endothelium
+
+numpy>=1.24
+pandas>=1.5
+scipy>=1.10
+tifffile>=2023.7
+scikit-image>=0.21
+opencv-python>=4.8
+
+# Optional: GPU acceleration for confetti_mask_colors.py (falls back to CPU if absent)
+# cupy-cuda12x
